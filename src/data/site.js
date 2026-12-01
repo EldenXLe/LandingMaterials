@@ -56,7 +56,7 @@ export const site = {
       tag: "Mais vendido",
       whatsappText: "Olá! Quero orçamento de cimento (saco 50kg).",
       image:
-        "https://st3.depositphotos.com/1001335/15855/i/450/depositphotos_158559396-stock-photo-cement-bags-stack-paper-sacks.jpg",
+        "https://images.unsplash.com/photo-1773394089934-3e29f2a3d6a9?q=80&w=1200&auto=format&fit=crop",
     },
     {
       name: "Areia / Pedra",
@@ -65,7 +65,7 @@ export const site = {
       tag: "Entrega rápida",
       whatsappText: "Olá! Quero orçamento de areia e/ou pedra com entrega.",
       image:
-        "https://terminalconstrucao.com.br/images/stories/virtuemart/product/areia%20e%20pedra.jpg",
+        "https://images.unsplash.com/photo-1795514242699-81767f681d35?q=80&w=1200&auto=format&fit=crop",
     },
     {
       name: "Tijolo / Bloco",
@@ -74,7 +74,7 @@ export const site = {
       tag: "Obra",
       whatsappText: "Olá! Quero orçamento de tijolo/bloco. Quantidade: ____.",
       image:
-        "https://cdn.prod.website-files.com/5b5694df76451f74367f58e3/65a9d16a52ce3e7600a115d0_Tijolos---Blok-(1).webp",
+        "https://images.unsplash.com/photo-1559322575-2f4e66131d55?q=80&w=1200&auto=format&fit=crop",
     },
     {
       name: "Tintas e acabamentos",
@@ -99,9 +99,9 @@ export const site = {
 
   gallery: [
     "https://images.unsplash.com/photo-1631856954655-966f97d809de?q=80&w=1446&auto=format&fit=crop",
-    "https://plus.unsplash.com/premium_photo-1676154517862-3d39720f63f5?q=80&w=764&auto=format&fit=crop",
-    "https://plus.unsplash.com/premium_photo-1663013598423-577b43b1ed54?q=80&w=1470&auto=format&fit=crop",
-    "https://cdn.prod.website-files.com/5b5694df76451f74367f58e3/65a9d16a52ce3e7600a115d0_Tijolos---Blok-(1).webp",
+    "https://images.unsplash.com/photo-1775049525334-6a797b803823?q=80&w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1765744893064-dce3184289ef?q=80&w=1400&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1629608564457-5d74829a9e14?q=80&w=1400&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1581783898377-1c85bf937427?q=80&w=1400&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1608613304899-ea8098577e38?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   ],

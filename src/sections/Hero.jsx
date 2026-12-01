@@ -16,7 +16,7 @@ export default function Hero() {
     <section className="relative overflow-hidden">
       {/* fundo */}
       <div className="absolute inset-0">
-        <div className="h-full w-full bg-[url('https://plus.unsplash.com/premium_photo-1682144835480-dec6a3bb54a1?q=80&w=1470&auto=format&fit=crop')] bg-cover bg-center" />
+        <div className="h-full w-full bg-[url('https://images.unsplash.com/photo-1587582423116-ec07293f0395?q=80&w=1470&auto=format&fit=crop')] bg-cover bg-center" />
         <div className="absolute inset-0 bg-black/75" />
       </div>
 
